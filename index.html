@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Қазақ Мәдениеті Виртуалды Музейі</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>Қазақ Мәдениеті Музейі</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="#home" class="nav-link active">Басты бет</a></li>
+                    <li><a href="#traditions" class="nav-link">Дәстүрлер</a></li>
+                    <li><a href="#instruments" class="nav-link">Аспаптар</a></li>
+                    <li><a href="#customs" class="nav-link">Салт-дәстүр</a></li>
+                    <li><a href="#gallery" class="nav-link">Галерея</a></li>
+                </ul>
+                <div class="burger">
+                    <div class="line1"></div>
+                    <div class="line2"></div>
+                    <div class="line3"></div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h2 class="hero-title">Қазақ Мәдениетінің Виртуалды Музейіне Қош Келдіңіз</h2>
+                <p class="hero-subtitle">Ұлттық мұраны танып, үйреніңіз</p>
+                <button class="cta-button" onclick="scrollToSection('traditions')">Танысуды бастау</button>
+            </div>
+        </section>
+
+        <section id="traditions" class="section">
+            <div class="container">
+                <h2 class="section-title">Қазақ Дәстүрлері</h2>
+                <div class="cards-grid">
+                    <div class="card" onclick="openModal('shanyrak')">
+                        <img src="images/Shanyrak.png" alt="Шаңырақ" class="card-image">
+                        <h3>Шаңырақ</h3>
+                        <p>Үйдің жүрегі - отбасы бірлігінің символы</p>
+                    </div>
+                    <div class="card" onclick="openModal('yurt')">
+                        <img src="images/Yurt.png" alt="Киіз үй" class="card-image">
+                        <h3>Киіз үй</h3>
+                        <p>Көшпенділердің ұлттық тұрағы</p>
+                    </div>
+                    <div class="card" onclick="openModal('hospitality')">
+                        <img src="images/Konak.png" alt="Қонақжайлылық" class="card-image">
+                        <h3>Қонақжайлылық</h3>
+                        <p>Қазақтың ұлттық қасиеті</p>
+                    </div>
+                    <div class="card" onclick="openModal('baiterek')">
+                        <img src="images/Baiterek.png" alt="Байтерек" class="card-image">
+                        <h3>Байтерек</h3>
+                        <p>Өмір ағашының аңызы</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="instruments" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Ұлттық Аспаптар</h2>
+                <div class="instruments-grid">
+                    <div class="instrument-card" onclick="openModal('dombra')">
+                        <img src="images/Dombyra.png" alt="Домбыра" class="instrument-image">
+                        <div class="instrument-content">
+                            <h3>Домбыра</h3>
+                            <p>Екі ішекті қазақтың ең танымал аспабы</p>
+                            <button class="learn-more">Толығырақ</button>
+                        </div>
+                    </div>
+                    <div class="instrument-card" onclick="openModal('kobyz')">
+                        <img src="images/Kobyz.png" alt="Қобыз" class="instrument-image">
+                        <div class="instrument-content">
+                            <h3>Қобыз</h3>
+                            <p>Бақсылардың киелі аспабы</p>
+                            <button class="learn-more">Толығырақ</button>
+                        </div>
+                    </div>
+                    <div class="instrument-card" onclick="openModal('sherter')">
+                        <img src="images/Sabyzgy.png" alt="Сыбызғы" class="instrument-image">
+                        <div class="instrument-content">
+                            <h3>Сыбызғы</h3>
+                            <p>Көшпенділердің үрлемелі аспабы</p>
+                            <button class="learn-more">Толығырақ</button>
+                        </div>
+                    </div>
+                    <div class="instrument-card" onclick="openModal('dauylpaz')">
+                        <img src="images/Dayilpaz.png" alt="Дауылпаз" class="instrument-image">
+                        <div class="instrument-content">
+                            <h3>Дауылпаз</h3>
+                            <p>Соғылмалы ұлттық аспап</p>
+                            <button class="learn-more">Толығырақ</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="customs" class="section">
+            <div class="container">
+                <h2 class="section-title">Салт-дәстүр және Рәсімдер</h2>
+                <div class="timeline">
+                    <div class="timeline-item" onclick="openModal('tusaukesar')">
+                        <div class="timeline-marker">1</div>
+                        <div class="timeline-content">
+                            <h3>Тұсаукесер</h3>
+                            <p>Баланың алғашқы қадамын мерекелеу рәсімі</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" onclick="openModal('betashar')">
+                        <div class="timeline-marker">2</div>
+                        <div class="timeline-content">
+                            <h3>Беташар</h3>
+                            <p>Келіннің жаңа отбасымен танысу рәсімі</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" onclick="openModal('nauryz')">
+                        <div class="timeline-marker">3</div>
+                        <div class="timeline-content">
+                            <h3>Наурыз мейрамы</h3>
+                            <p>Жаңа жылдың басталуын тойлау</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item" onclick="openModal('ashamayga')">
+                        <div class="timeline-marker">4</div>
+                        <div class="timeline-content">
+                            <h3>Асқа шақыру</h3>
+                            <p>Той-думан және қонақ күту дәстүрі</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section section-alt">
+            <div class="container">
+                <h2 class="section-title">Фото Галерея</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item">
+                        <img src="images/Kyim.png" alt="Ұлттық киім" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Ұлттық киім</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/Koloner.png" alt="Қолөнер" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Қолөнер</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/Tagamdar.png" alt="Ұлттық тағамдар" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Ұлттық тағамдар</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/Merekeler.png" alt="Мерекелер" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Мерекелер</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/Yi.png" alt="Киіз үй ішкі көрінісі" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Киіз үй</h4>
+                        </div>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="images/Aspaptar.png" alt="Ұлттық аспаптар" class="gallery-image">
+                        <div class="gallery-overlay">
+                            <h4>Ұлттық аспаптар</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close-button" onclick="closeModal()">&times;</span>
+            <div id="modal-body">
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Қазақ Мәдениеті Виртуалды Музейі. Барлық құқықтар қорғалған.</p>
+            <p>Қазақстанның мәдени мұрасын сақтау және насихаттау</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
